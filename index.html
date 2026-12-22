@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pranaw Rakshan R — First-year B.E. Computer Science and Engineering student at KPR Institute of Engineering and Technology, interested in AI, programming, and problem solving.">
+  <meta name="author" content="Pranaw Rakshan R">
+  <meta name="theme-color" content="#0a1220" id="theme-color-meta">
+  <title>Pranaw Rakshan R — Computer Science Student</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%231e40af'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='Arial, sans-serif' font-size='27' font-weight='800' text-anchor='middle' fill='%23ffffff'%3EPR%3C/text%3E%3C/svg%3E">
+
+  <!-- Prevent flash of incorrect theme before stylesheet renders -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('pr-portfolio-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) {
+          meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0a1220');
+        }
+      } catch (e) {
+        // Ignore storage access errors in restricted browsing modes
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="nav-brand" aria-label="Pranaw Rakshan R — Back to top">
+        <span class="brand-mark" aria-hidden="true">PR</span>
+        <span class="brand-name">Pranaw Rakshan R</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+          <li><a href="#education" class="nav-link" id="nav-link-education">Education</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+          <li><a href="#interests" class="nav-link" id="nav-link-interests">Interests</a></li>
+          <!-- Future sections can be added here (e.g., Projects, Certifications, Achievements) -->
+          <li><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-button theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle light and dark theme"
+        >
+          <!-- Sun icon (shown in dark mode to switch to light) -->
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode to switch to dark) -->
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-button menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link" id="mobile-nav-about">About</a></li>
+          <li><a href="#education" class="mobile-nav-link" id="mobile-nav-education">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" id="mobile-nav-skills">Skills</a></li>
+          <li><a href="#interests" class="mobile-nav-link" id="mobile-nav-interests">Interests</a></li>
+          <li><a href="#contact" class="mobile-nav-link" id="mobile-nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-name" id="hero-name">Pranaw Rakshan R</h1>
+          <p class="hero-role">B.E. Computer Science and Engineering, 1st Year</p>
+          <p class="hero-college">
+            <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>KPR Institute of Engineering and Technology</span>
+          </p>
+          <p class="hero-tagline">
+            Computer Science student interested in AI, programming and problem solving
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" id="hero-contact-btn">
+              <span>Contact Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!--
+            TO ADD YOUR PHOTO LATER:
+            1. Place your image inside an `assets/` folder (e.g., `assets/profile.jpg`).
+            2. Replace the <span class="avatar-initials"> element below with:
+               <img src="assets/profile.jpg" alt="Portrait of Pranaw Rakshan R" class="avatar-photo">
+          -->
+          <div class="avatar-frame" role="img" aria-label="Placeholder profile photo with initials PR">
+            <span class="avatar-initials" aria-hidden="true">PR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-layout">
+          <div class="section-header reveal">
+            <p class="section-eyebrow">Profile</p>
+            <h2 class="section-title" id="about-heading">About Me</h2>
+          </div>
+
+          <div class="about-body reveal">
+            <p>
+              I am a passionate first-year Computer Science Engineering student, eager to learn, explore new technologies, and develop strong technical and problem-solving abilities through practical projects and continuous learning.
+            </p>
+            <p>
+              I aim to explore emerging technologies, gain practical knowledge through projects, and grow into a skilled and responsible technology professional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education Section (Timeline) -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Academic Background</p>
+          <h2 class="section-title" id="education-heading">Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item timeline-item--current reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-status">Current</span>
+              </div>
+              <h3 class="timeline-institution">KPR Institute of Engineering and Technology</h3>
+              <p class="timeline-program">B.E. Computer Science and Engineering, 1st Year</p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-card">
+              <h3 class="timeline-institution">Achyuta Academy Matriculation Higher Secondary School</h3>
+              <p class="timeline-program">Higher Secondary Education, 84.9%</p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-card">
+              <h3 class="timeline-institution">Achyuta Academy Matriculation Higher Secondary School</h3>
+              <p class="timeline-program">Secondary Education, 70%</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section (Cards) -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Strengths</p>
+          <h2 class="section-title" id="skills-heading">Skills</h2>
+        </div>
+
+        <div class="cards-grid cards-grid--two">
+          <article class="feature-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M12 2a7 7 0 0 0-4 12.74c.63.48 1 1.24 1 2.04V17h6v-.22c0-.8.37-1.56 1-2.04A7 7 0 0 0 12 2Z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Problem-solving</h3>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="12" cy="18" r="3"></circle>
+                <path d="M8.5 7.5 11 15"></path>
+                <path d="M15.5 7.5 13 15"></path>
+                <path d="M9 6h6"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Logical thinking</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interests Section (Cards with Icons) -->
+    <section class="section" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Areas of Focus</p>
+          <h2 class="section-title" id="interests-heading">Interests</h2>
+        </div>
+
+        <div class="cards-grid cards-grid--three">
+          <article class="feature-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                <rect x="9" y="9" width="6" height="6" rx="1"></rect>
+                <path d="M9 2v2"></path>
+                <path d="M15 2v2"></path>
+                <path d="M9 20v2"></path>
+                <path d="M15 20v2"></path>
+                <path d="M2 9h2"></path>
+                <path d="M2 15h2"></path>
+                <path d="M20 9h2"></path>
+                <path d="M20 15h2"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Artificial Intelligence</h3>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+            <h3 class="card-title">Programming</h3>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="12" r="1.5" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <h3 class="card-title">Problem Solving</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      EXTENDING THIS WEBSITE LATER:
+      Insert future sections (such as Projects, Certifications, Achievements, or Extracurricular)
+      above the Contact section using the same `.section` / `.section-alt` alternating classes
+      and add corresponding links in the header and mobile navigation menus.
+    -->
+
+    <!-- 6. Contact Section -->
+    <section class="section section-alt contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-eyebrow">Connect</p>
+            <h2 class="section-title" id="contact-heading">Contact</h2>
+            <p class="contact-subtitle">
+              Feel free to reach out via email or connect with me on LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-methods">
+            <div class="email-row">
+              <a
+                href="mailto:pranawrakshan36@gmail.com"
+                class="contact-email"
+                id="contact-email-link"
+              >
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>pranawrakshan36@gmail.com</span>
+              </a>
+
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-email-btn"
+                data-email="pranawrakshan36@gmail.com"
+                aria-label="Copy email address"
+              >
+                <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://www.linkedin.com/in/pranaw-rakshan-r-5b413b435"
+                class="btn btn-primary"
+                id="contact-linkedin-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-icon btn-icon--lead" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+                <span>LinkedIn</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Pranaw Rakshan R. All rights reserved.
+      </p>
+      <a href="#home" class="back-to-top" id="back-to-top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
